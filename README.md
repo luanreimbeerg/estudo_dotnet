@@ -507,7 +507,9 @@ Exemplo:
 
 ```
 Projeto.API  
-Projeto.Application  
-Projeto.Domain  
+Projeto.Application
+Projeto.Communication  
+Projeto.Domain
+Projeto.Exception  
 Projeto.Infrastructure
 ```
